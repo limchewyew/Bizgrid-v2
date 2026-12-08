@@ -1,0 +1,26 @@
+/* Keep logo images in tooltip headers uniform, including on narrow screens. */
+.tooltip-header {
+    overflow: visible;
+}
+
+.tooltip-logo {
+    display: block;
+    box-sizing: border-box;
+    width: 56px;
+    height: 56px;
+    min-width: 56px;
+    min-height: 56px;
+    padding: 2px;
+    object-fit: contain;
+    object-position: center;
+    background: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .tooltip-logo {
+        width: 56px;
+        height: 56px;
+        min-width: 56px;
+        min-height: 56px;
+    }
+}
