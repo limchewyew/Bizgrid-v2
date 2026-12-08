@@ -110,6 +110,7 @@ function parseCSVData(csvText) {
                 latitude: latitude,
                 longitude: longitude,
                 description: row['description']?.trim() || 'No description',
+                activity: row['activity']?.trim() || row['industry']?.trim() || row['sector']?.trim() || 'Unknown',
                 website: row['website']?.trim() || '#',
                 linkedin: row['linkedin']?.trim() || '#',
                 employees: row['number of employees']?.trim() || 'N/A',
